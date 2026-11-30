@@ -1,5 +1,9 @@
 # admiralpeds 0.4.0.9000
 
+## Updates of Existing Functions
+
+- `derive_params_growth_age()` and `derive_params_growth_height()` now compute the percentile from the WHO-adjusted z-score when `who_correction = TRUE`. (#155)
+
 ## Documentation
 
 - Updated the documentation and test cases for age unit handling in input data and metadata. (#133)
