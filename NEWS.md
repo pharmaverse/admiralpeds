@@ -1,4 +1,10 @@
-# admiralpeds 0.4.0.9000
+# admiralpeds (development version)
+
+## Documentation
+
+- Assigned "admiral_df" class to all datasets produced by `{admiralpeds}` functions. (#153)
+
+# admiralpeds 0.4.0
 
 ## Documentation
 
