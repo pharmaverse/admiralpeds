@@ -1,6 +1,6 @@
 #' @keywords internal
 #' @family internal
-#' @importFrom admiral signal_duplicate_records
+#' @importFrom admiral signal_duplicate_records admiral_df
 #'
 #' @importFrom admiraldev
 #'   assert_character_scalar assert_data_frame assert_expr assert_symbol
