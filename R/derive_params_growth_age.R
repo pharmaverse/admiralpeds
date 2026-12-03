@@ -419,7 +419,8 @@ derive_params_growth_age <- function(dataset,
   }
 
   dataset_final <- dataset_final %>%
-    select(-c(SD2pos, SD3pos, SD2neg, SD3neg, age_bins))
+    select(-c(SD2pos, SD3pos, SD2neg, SD3neg, age_bins)) %>%
+    admiral_df(metadata_from = dataset_final)
 
   dataset_final
 }
