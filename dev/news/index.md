@@ -2,6 +2,28 @@
 
 ## admiralpeds (development version)
 
+### Various
+
+Developer Notes
+
+- Added `AGENTS.md` and `tests/testthat/AGENTS.md` to give AI coding
+  assistants context on
+  [admiral](https://pharmaverse.github.io/admiral/)/ADaM conventions,
+  kept current by a monthly `{admiralci}` workflow that syncs
+  [admiraldev](https://pharmaverse.github.io/admiraldev/) guidance,
+  following the same pattern adopted by
+  [admiral](https://pharmaverse.github.io/admiral/).
+  ([\#150](https://github.com/pharmaverse/admiralpeds/issues/150))
+
+- Bumped `RoxygenNote` to 8.1.0. `DESCRIPTION` now stores this as
+  `Config/roxygen2/version`, following roxygen2’s migration away from
+  the `RoxygenNote` field.
+  ([\#152](https://github.com/pharmaverse/admiralpeds/issues/152))
+
+## admiralpeds 0.4.0
+
+CRAN release: 2026-07-14
+
 ### Documentation
 
 - Updated the documentation and test cases for age unit handling in
@@ -34,8 +56,9 @@ Developer Notes
   ([\#141](https://github.com/pharmaverse/admiralpeds/issues/141))
 
 - Up-versioned [admiraldev](https://pharmaverse.github.io/admiraldev/)
-  to 1.5.0, as the custom {admiral} roclets (i.e., `roxygen_*()`
-  functions) have now been moved to
+  to 1.5.0, as the custom
+  [admiral](https://pharmaverse.github.io/admiral/) roclets (i.e.,
+  `roxygen_*()` functions) have now been moved to
   [admiraldev](https://pharmaverse.github.io/admiraldev/).
   ([\#142](https://github.com/pharmaverse/admiralpeds/issues/142))
 

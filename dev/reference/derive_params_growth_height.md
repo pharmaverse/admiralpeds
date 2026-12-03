@@ -308,6 +308,7 @@ derive_params_growth_height(
     PARAM = "Weight-for-height/length percentile"
   )
 )
+#> # An admiral dataset (class: BDS (inferred))
 #> # A tibble: 162 × 37
 #>    USUBJID     BRTHDTC  SEX   STUDYID DOMAIN VSSEQ VSTESTCD VSTEST VSPOS VSORRES
 #>    <chr>       <chr>    <chr> <chr>   <chr>  <int> <chr>    <chr>  <chr> <chr>  

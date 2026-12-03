@@ -371,6 +371,7 @@ derive_params_growth_age(
     PARAM = "Height-for-age percentile"
   )
 )
+#> # An admiral dataset
 #> # A tibble: 7 × 47
 #>   USUBJID     BRTHDTC   SEX   STUDYID DOMAIN VSSEQ VSTESTCD VSTEST VSPOS VSORRES
 #>   <chr>       <chr>     <chr> <chr>   <chr>  <int> <chr>    <chr>  <chr> <chr>  
@@ -396,6 +397,7 @@ derive_params_growth_age(
 #> ℹ Conversion factors: 1 year = 365.25 days, 1 month = 30.4375 days, 1 week = 7
 #>   days
 #> ℹ Consider standardizing age units before calling this function.
+#> # An admiral dataset (class: BDS (inferred))
 #> # A tibble: 232 × 39
 #>    USUBJID     BRTHDTC  SEX   STUDYID DOMAIN VSSEQ VSTESTCD VSTEST VSPOS VSORRES
 #>    <chr>       <chr>    <chr> <chr>   <chr>  <int> <chr>    <chr>  <chr> <chr>  
