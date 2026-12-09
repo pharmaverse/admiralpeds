@@ -33,11 +33,11 @@ unless otherwise specified.*
 
 # Programming Workflow
 
--   [Metadata](#metadata)
--   [Initial ADVS Set-up](#advs_start)
--   [Derive Additional Variables for Anthropometric
+* [Metadata](#metadata)
+* [Initial ADVS Set-up](#advs_start)
+* [Derive Additional Variables for Anthropometric
     indicators](#derive_vars)
--   [Derive Additional Parameters for Anthropometric
+* [Derive Additional Parameters for Anthropometric
     indicators](#derive_params)
 * [Metadata](#metadata)
 * [Initial ADVS Set-up](#advs_start)
