@@ -359,7 +359,7 @@ advs_age_wt <- advs %>%
     )
   )
 
-#### Check the intermediate dataset ----`
+#### Check the intermediate dataset ----
 # Store the dataset name and key variables, then summarize the dataset. The
 # summary checks that there is one record per key and reports the content of
 # the dataset, comparing its subjects with ADSL
@@ -409,7 +409,7 @@ advs_age <- advs_age_wt %>%
     )
   )
 
-#### Check the intermediate dataset ----`
+#### Check the intermediate dataset ----
 # Store the dataset name and key variables, then summarize the dataset. The
 # summary checks that there is one record per key and reports the content of
 # the dataset, comparing its subjects with ADSL
@@ -452,7 +452,7 @@ advs_ht_lgth <- advs %>%
     filter = AAGECUR < 730.5
   )
 
-#### Check the intermediate dataset ----`
+#### Check the intermediate dataset ----
 # Store the dataset name and key variables, then summarize the dataset. The
 # summary checks that there is one record per key and reports the content of
 # the dataset, comparing its subjects with ADSL
@@ -550,7 +550,7 @@ advs <- advs %>%
     check_type = "error"
   )
 
-#### Check the final dataset ----`
+#### Check the final dataset ----
 # Store the dataset name and key variables, then summarize the final dataset. The
 # summary checks that there is one record per key and reports the content of
 # the dataset, comparing its subjects with ADSL
