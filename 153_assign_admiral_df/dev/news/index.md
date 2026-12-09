@@ -4,9 +4,9 @@
 
 ### Documentation
 
-- Added summaries for the intermediate datasets in the `ad_advs`
-  template and the final dataset in the
-  `Creating a Pediatrics ADVS ADaM` vignette.
+- Added summaries for the intermediate datasets in the `ADVS` template
+  and the final dataset in the `Creating a Pediatrics ADVS ADaM`
+  vignette.
   ([\#153](https://github.com/pharmaverse/admiralpeds/issues/153))
 
 ### Various
