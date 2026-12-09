@@ -359,6 +359,21 @@ advs_age_wt <- advs %>%
     )
   )
 
+#### Check the intermediate dataset ----
+# Store the dataset name and key variables, then summarize the dataset. The
+# summary checks that there is one record per key and reports the content of
+# the dataset, comparing its subjects with ADSL
+# Note: store the keys in a variable to easily check the intermediate dataset multiple times
+key_vars <- c("STUDYID", "USUBJID", "PARAMCD", "AVISITN", "ADT", "VISITNUM", "ATPTN")
+
+advs_age_wt <- admiral_df(
+  advs_age_wt,
+  dataset_name = "advs_age_wt",
+  dataset_keys = exprs(key_vars)
+)
+
+summary(advs_age_wt, adsl = adsl)
+
 ### For Height/Head Circumference by Age ----
 
 advs_age <- advs_age_wt %>%
@@ -395,6 +410,18 @@ advs_age <- advs_age_wt %>%
     )
   )
 
+#### Check the intermediate dataset ----
+# Store the dataset name and key variables, then summarize the dataset. The
+# summary checks that there is one record per key and reports the content of
+# the dataset, comparing its subjects with ADSL
+advs_age <- admiral_df(
+  advs_age,
+  dataset_name = "advs_age",
+  dataset_keys = exprs(key_vars)
+)
+
+summary(advs_age, adsl = adsl)
+
 ## Derive Anthropometric indicators (Z-Scores/Percentiles-for-Height/Length) for Weight by Height/Length based on Standard Growth Charts ----
 cli::cli_inform("To derive height/length parameters, below function assumes that the
 values in your height parameter input data are for body length - therefore
@@ -423,6 +450,18 @@ advs_ht_lgth <- advs %>%
     ),
     filter = AAGECUR < 730.5
   )
+
+#### Check the intermediate dataset ----
+# Store the dataset name and key variables, then summarize the dataset. The
+# summary checks that there is one record per key and reports the content of
+# the dataset, comparing its subjects with ADSL
+advs_ht_lgth <- admiral_df(
+  advs_ht_lgth,
+  dataset_name = "advs_ht_lgth",
+  dataset_keys = exprs(key_vars)
+)
+
+summary(advs_ht_lgth, adsl = adsl)
 
 # Combine the records for Weight by Height/Length
 advs <- advs_age %>%
@@ -507,6 +546,18 @@ advs <- advs %>%
     order = exprs(PARAMCD, ADT, AVISITN),
     check_type = "error"
   )
+
+#### Check the final dataset ----
+# Store the dataset name and key variables, then summarize the final dataset. The
+# summary checks that there is one record per key and reports the content of
+# the dataset, comparing its subjects with ADSL
+advs <- admiral_df(
+  advs,
+  dataset_name = "ADVS",
+  dataset_keys = exprs(key_vars)
+)
+
+summary(advs, adsl = adsl)
 
 # Final Steps, Select final variables and Add labels
 # This process will be based on your metadata, no example given for this reason

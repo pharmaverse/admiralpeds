@@ -33,11 +33,11 @@ unless otherwise specified.*
 
 # Programming Workflow
 
--   [Metadata](#metadata)
--   [Initial ADVS Set-up](#advs_start)
--   [Derive Additional Variables for Anthropometric
+* [Metadata](#metadata)
+* [Initial ADVS Set-up](#advs_start)
+* [Derive Additional Variables for Anthropometric
     indicators](#derive_vars)
--   [Derive Additional Parameters for Anthropometric
+* [Derive Additional Parameters for Anthropometric
     indicators](#derive_params)
 * [Metadata](#metadata)
 * [Initial ADVS Set-up](#advs_start)
@@ -47,6 +47,7 @@ unless otherwise specified.*
     `derive_params_growth_age()`](#age-unit-handling)    
 * [Derive Additional Parameters for Anthropometric
   indicators](#derive_params)
+* [Summarize and Check the dataset against ADSL](#summary)  
 * [Remaining ADVS Set-up](#advs_end)
 
 ## Metadata {#metadata}
@@ -615,6 +616,20 @@ child can stand (on average, two years) and the preference of the measurer.
 If you have strict CRF (case report form) guidelines that standing height
 (rather than body length) was measured, you could add 0.7 cm to these values to
 approximate the child's body length.
+
+## Summarize and Check the dataset against ADSL {#summary}
+
+As the dataset is now nearly complete, this is a good point to check it against `ADSL`. Tagging it with its name and key variables using `admiral_df()` allows `summary()` to verify that there is one record per key. Passing `ADSL` also shows how many subjects from this dataset have Pediatric Analysis data and whether any subjects are missing from `ADSL`.
+
+```{r eval=TRUE}
+advs <- admiral_df(
+  advs,
+  dataset_name = "ADVS",
+  dataset_keys = exprs(STUDYID, USUBJID, PARAMCD, AVISIT, ADT, VISITNUM, ATPTN)
+)
+
+summary(advs, adsl = adsl)
+```
 
 ## Remaining ADVS Set-up {#advs_end}
 
