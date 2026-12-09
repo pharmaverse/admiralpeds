@@ -363,12 +363,13 @@ advs_age_wt <- advs %>%
 # Store the dataset name and key variables, then summarize the dataset. The
 # summary checks that there is one record per key and reports the content of
 # the dataset, comparing its subjects with ADSL
+# Note: store the keys in a variable to easily check the intermediate dataset multiple times
+key_vars <- c("STUDYID", "USUBJID", "PARAMCD", "AVISITN", "ADT", "VISITNUM", "ATPTN")
+
 advs_age_wt <- admiral_df(
   advs_age_wt,
   dataset_name = "advs_age_wt",
-  dataset_keys = exprs(
-    STUDYID, USUBJID, PARAMCD, AVISITN, ADT, VISITNUM, ATPTN
-  )
+  dataset_keys = exprs(key_vars)
 )
 
 summary(advs_age_wt, adsl = adsl)
@@ -416,9 +417,7 @@ advs_age <- advs_age_wt %>%
 advs_age <- admiral_df(
   advs_age,
   dataset_name = "advs_age",
-  dataset_keys = exprs(
-    STUDYID, USUBJID, PARAMCD, AVISITN, ADT, VISITNUM, ATPTN
-  )
+  dataset_keys = exprs(key_vars)
 )
 
 summary(advs_age, adsl = adsl)
@@ -459,9 +458,7 @@ advs_ht_lgth <- advs %>%
 advs_ht_lgth <- admiral_df(
   advs_ht_lgth,
   dataset_name = "advs_ht_lgth",
-  dataset_keys = exprs(
-    STUDYID, USUBJID, PARAMCD, AVISITN, ADT, VISITNUM, ATPTN
-  )
+  dataset_keys = exprs(key_vars)
 )
 
 summary(advs_ht_lgth, adsl = adsl)
@@ -557,9 +554,7 @@ advs <- advs %>%
 advs <- admiral_df(
   advs,
   dataset_name = "ADVS",
-  dataset_keys = exprs(
-    STUDYID, USUBJID, PARAMCD, AVISITN, ADT, VISITNUM, ATPTN
-  )
+  dataset_keys = exprs(key_vars)
 )
 
 summary(advs, adsl = adsl)
