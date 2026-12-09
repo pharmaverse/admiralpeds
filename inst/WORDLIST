@@ -27,6 +27,7 @@ ai
 anthropometric
 bds
 der
+df
 funder
 kapa
 measurer
@@ -39,4 +40,3 @@ roclets
 roxygen
 th
 tibble
-tooltips
