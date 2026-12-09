@@ -495,12 +495,13 @@ ad_advs.R
 <span><span class="co"># Store the dataset name and key variables, then summarize the dataset. The</span></span>
 <span><span class="co"># summary checks that there is one record per key and reports the content of</span></span>
 <span><span class="co"># the dataset, comparing its subjects with ADSL</span></span>
+<span><span class="co"># Note: store the keys in a variable to easily check the intermediate dataset multiple times</span></span>
+<span><span class="va">key_vars</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"STUDYID"</span>, <span class="st">"USUBJID"</span>, <span class="st">"PARAMCD"</span>, <span class="st">"AVISITN"</span>, <span class="st">"ADT"</span>, <span class="st">"VISITNUM"</span>, <span class="st">"ATPTN"</span><span class="op">)</span></span>
+<span></span>
 <span><span class="va">advs_age_wt</span> <span class="op">&lt;-</span> <span class="fu"><a href="https:/pharmaverse.github.io/admiral/cran-release/reference/admiral_df.html">admiral_df</a></span><span class="op">(</span></span>
 <span>  <span class="va">advs_age_wt</span>,</span>
 <span>  dataset_name <span class="op">=</span> <span class="st">"advs_age_wt"</span>,</span>
-<span>  dataset_keys <span class="op">=</span> <span class="fu"><a href="https://rlang.r-lib.org/reference/defusing-advanced.html" class="external-link">exprs</a></span><span class="op">(</span></span>
-<span>    <span class="va">STUDYID</span>, <span class="va">USUBJID</span>, <span class="va">PARAMCD</span>, <span class="va">AVISITN</span>, <span class="va">ADT</span>, <span class="va">VISITNUM</span>, <span class="va">ATPTN</span></span>
-<span>  <span class="op">)</span></span>
+<span>  dataset_keys <span class="op">=</span> <span class="fu"><a href="https://rlang.r-lib.org/reference/defusing-advanced.html" class="external-link">exprs</a></span><span class="op">(</span><span class="va">key_vars</span><span class="op">)</span></span>
 <span><span class="op">)</span></span>
 <span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span><span class="va">advs_age_wt</span>, adsl <span class="op">=</span> <span class="va">adsl</span><span class="op">)</span></span>
@@ -548,9 +549,7 @@ ad_advs.R
 <span><span class="va">advs_age</span> <span class="op">&lt;-</span> <span class="fu"><a href="https:/pharmaverse.github.io/admiral/cran-release/reference/admiral_df.html">admiral_df</a></span><span class="op">(</span></span>
 <span>  <span class="va">advs_age</span>,</span>
 <span>  dataset_name <span class="op">=</span> <span class="st">"advs_age"</span>,</span>
-<span>  dataset_keys <span class="op">=</span> <span class="fu"><a href="https://rlang.r-lib.org/reference/defusing-advanced.html" class="external-link">exprs</a></span><span class="op">(</span></span>
-<span>    <span class="va">STUDYID</span>, <span class="va">USUBJID</span>, <span class="va">PARAMCD</span>, <span class="va">AVISITN</span>, <span class="va">ADT</span>, <span class="va">VISITNUM</span>, <span class="va">ATPTN</span></span>
-<span>  <span class="op">)</span></span>
+<span>  dataset_keys <span class="op">=</span> <span class="fu"><a href="https://rlang.r-lib.org/reference/defusing-advanced.html" class="external-link">exprs</a></span><span class="op">(</span><span class="va">key_vars</span><span class="op">)</span></span>
 <span><span class="op">)</span></span>
 <span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span><span class="va">advs_age</span>, adsl <span class="op">=</span> <span class="va">adsl</span><span class="op">)</span></span>
@@ -591,9 +590,7 @@ ad_advs.R
 <span><span class="va">advs_ht_lgth</span> <span class="op">&lt;-</span> <span class="fu"><a href="https:/pharmaverse.github.io/admiral/cran-release/reference/admiral_df.html">admiral_df</a></span><span class="op">(</span></span>
 <span>  <span class="va">advs_ht_lgth</span>,</span>
 <span>  dataset_name <span class="op">=</span> <span class="st">"advs_ht_lgth"</span>,</span>
-<span>  dataset_keys <span class="op">=</span> <span class="fu"><a href="https://rlang.r-lib.org/reference/defusing-advanced.html" class="external-link">exprs</a></span><span class="op">(</span></span>
-<span>    <span class="va">STUDYID</span>, <span class="va">USUBJID</span>, <span class="va">PARAMCD</span>, <span class="va">AVISITN</span>, <span class="va">ADT</span>, <span class="va">VISITNUM</span>, <span class="va">ATPTN</span></span>
-<span>  <span class="op">)</span></span>
+<span>  dataset_keys <span class="op">=</span> <span class="fu"><a href="https://rlang.r-lib.org/reference/defusing-advanced.html" class="external-link">exprs</a></span><span class="op">(</span><span class="va">key_vars</span><span class="op">)</span></span>
 <span><span class="op">)</span></span>
 <span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span><span class="va">advs_ht_lgth</span>, adsl <span class="op">=</span> <span class="va">adsl</span><span class="op">)</span></span>
@@ -689,9 +686,7 @@ ad_advs.R
 <span><span class="va">advs</span> <span class="op">&lt;-</span> <span class="fu"><a href="https:/pharmaverse.github.io/admiral/cran-release/reference/admiral_df.html">admiral_df</a></span><span class="op">(</span></span>
 <span>  <span class="va">advs</span>,</span>
 <span>  dataset_name <span class="op">=</span> <span class="st">"ADVS"</span>,</span>
-<span>  dataset_keys <span class="op">=</span> <span class="fu"><a href="https://rlang.r-lib.org/reference/defusing-advanced.html" class="external-link">exprs</a></span><span class="op">(</span></span>
-<span>    <span class="va">STUDYID</span>, <span class="va">USUBJID</span>, <span class="va">PARAMCD</span>, <span class="va">AVISITN</span>, <span class="va">ADT</span>, <span class="va">VISITNUM</span>, <span class="va">ATPTN</span></span>
-<span>  <span class="op">)</span></span>
+<span>  dataset_keys <span class="op">=</span> <span class="fu"><a href="https://rlang.r-lib.org/reference/defusing-advanced.html" class="external-link">exprs</a></span><span class="op">(</span><span class="va">key_vars</span><span class="op">)</span></span>
 <span><span class="op">)</span></span>
 <span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span><span class="va">advs</span>, adsl <span class="op">=</span> <span class="va">adsl</span><span class="op">)</span></span>
