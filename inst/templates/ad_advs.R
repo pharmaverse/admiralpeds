@@ -365,7 +365,7 @@ advs_age_wt <- advs %>%
 # the dataset, comparing its subjects with ADSL
 advs_age_wt <- admiral_df(
   advs_age_wt,
-  dataset_name = "ADVS",
+  dataset_name = "advs_age_wt",
   dataset_keys = exprs(
     STUDYID, USUBJID, PARAMCD, AVISITN, ADT, VISITNUM, ATPTN
   )
@@ -415,7 +415,7 @@ advs_age <- advs_age_wt %>%
 # the dataset, comparing its subjects with ADSL
 advs_age <- admiral_df(
   advs_age,
-  dataset_name = "ADVS",
+  dataset_name = "advs_age",
   dataset_keys = exprs(
     STUDYID, USUBJID, PARAMCD, AVISITN, ADT, VISITNUM, ATPTN
   )
@@ -458,7 +458,7 @@ advs_ht_lgth <- advs %>%
 # the dataset, comparing its subjects with ADSL
 advs_ht_lgth <- admiral_df(
   advs_ht_lgth,
-  dataset_name = "ADVS",
+  dataset_name = "advs_ht_lgth",
   dataset_keys = exprs(
     STUDYID, USUBJID, PARAMCD, AVISITN, ADT, VISITNUM, ATPTN
   )
