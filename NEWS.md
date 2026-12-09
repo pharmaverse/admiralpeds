@@ -11,7 +11,11 @@ in the `Creating a Pediatrics ADVS ADaM` vignette. (#153)
 
 <summary>Developer Notes</summary>
 
-* Assigned the "admiral_df" class to all datasets produced by `{admiralpeds}` functions. (#153)
+* Added `AGENTS.md` and `tests/testthat/AGENTS.md` to give AI coding assistants context on `{admiral}`/ADaM conventions, kept current by a monthly `{admiralci}` workflow that syncs `{admiraldev}` guidance, following the same pattern adopted by `{admiral}`. (#150)
+
+* Bumped `RoxygenNote` to 8.1.0. `DESCRIPTION` now stores this as `Config/roxygen2/version`, following roxygen2's migration away from the `RoxygenNote` field. (#152)
+
+* Assigned the "admiral_df" class to all datasets produced by `{admiralpeds}` functions; Bumped `RoxygenNote` to 8.1.2. (#153)
 
 </details>
 
@@ -38,8 +42,6 @@ in the `Creating a Pediatrics ADVS ADaM` vignette. (#153)
 * Removed links to templates. (#141)
 
 * Up-versioned `{admiraldev}` to 1.5.0, as the custom `{admiral}` roclets (i.e., `roxygen_*()` functions) have now been moved to `{admiraldev}`. (#142)
-
-* Bumped `RoxygenNote` to 8.1.0. `DESCRIPTION` now stores this as `Config/roxygen2/version`, following roxygen2's migration away from the `RoxygenNote` field. (#152)
 
 </details>
 
