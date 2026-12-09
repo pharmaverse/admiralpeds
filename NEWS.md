@@ -2,7 +2,18 @@
 
 ## Documentation
 
-- Assigned "admiral_df" class to all datasets produced by `{admiralpeds}` functions. (#153)
+- Added summaries for the intermediate datasets in the `ad_advs` template and the final dataset
+in the `Creating a Pediatrics ADVS ADaM` vignette. (#153)
+
+## Various
+
+<details>
+
+<summary>Developer Notes</summary>
+
+* Assigned the "admiral_df" class to all datasets produced by `{admiralpeds}` functions. (#153)
+
+</details>
 
 # admiralpeds 0.4.0
 
